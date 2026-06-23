@@ -1,8 +1,0 @@
-.env
-__pycache__/
-*.pyc
-data/uploads/
-data/faiss_index/
-.venv/
-venv/
-.DS_Store
